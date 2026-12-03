@@ -12,23 +12,6 @@ class ScanQrCode extends StatefulWidget {
 
 class _ScanQrCodeState extends State<ScanQrCode> {
   String data = "Point the camera at a QR code";
-  /*
-  Future<void> scanQR() async {
-    try {
-      final qrCode = await FlutterBarcodeScanner.scanBarcode(
-        "#0x99000000",
-        "Cancel",
-        true,
-        ScanMode.QR,
-      );
-      if (!mounted) return;
-      setState(() {
-        this.data = qrCode.toString();
-      });
-    } on PlatformException {
-      data = "Fail to read qr code";
-    }
-  }  */
 
   @override
   Widget build(BuildContext context) {
